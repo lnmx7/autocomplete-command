@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/autocomplete-command)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `Autocomplete` `Options` `Bot` `Code`
 
 ## 🚀 Setup
