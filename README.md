@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/autocomplete-command)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Slash Commands` `Autocomplete` `Options` `Bot` `Code`
+`Discord` `discord.js` `Slash Commands` `Autocomplete` `Options` `Bot` `Code`
 
 ## 🚀 Setup
 1. Put the code in a `lang.js` file inside the `commands` folder
