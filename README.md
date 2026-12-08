@@ -2,7 +2,7 @@
 
 > A /lang slash command with a text option that suggests a list which filters as the member types (up to 25 suggestions). The base of any command with a long list such as works, names or products.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/autocomplete-command)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/autocomplete-command)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Slash Commands` `Autocomplete` `Options` `Bot` `Code`
@@ -35,6 +35,6 @@ See [`lang.js`](lang.js).
 أمر سلاش /lang فيه خيار نصي يقترح على العضو قائمة تتفلتر أثناء الكتابة (حتى 25 اقتراح). أساس أي أمر فيه قائمة طويلة مثل الأعمال أو الأسماء أو المنتجات.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/autocomplete-command/releases)
